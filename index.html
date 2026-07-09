@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Uğurcan ❤️ Hanife</title>
+
+<style>
+body{
+margin:0;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+background:linear-gradient(45deg,#ff4d6d,#ff9a9e);
+font-family:Arial;
+overflow:hidden;
+}
+
+.kutu{
+background:white;
+padding:30px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 0 20px pink;
+}
+
+h1{
+color:#ff0066;
+text-shadow:0 0 10px #ff0066,0 0 20px #ff66a3;
+animation:isik 1s infinite alternate;
+}
+
+button{
+padding:12px 25px;
+border:none;
+border-radius:10px;
+background:#ff0066;
+color:white;
+font-size:18px;
+cursor:pointer;
+box-shadow:0 0 15px #ff0066;
+}
+
+@keyframes isik{
+from{opacity:.6;}
+to{opacity:1;text-shadow:0 0 25px #fff,0 0 40px #ff0066;}
+}
+
+.kalp{
+position:absolute;
+color:red;
+font-size:25px;
+animation:uc 6s linear infinite;
+}
+
+@keyframes uc{
+0%{transform:translateY(100vh);}
+100%{transform:translateY(-120vh);}
+}
+</style>
+
+</head>
+<body>
+
+<div class="kutu">
+<h1>❤️ Uğurcan ❤️ Hanife ❤️</h1>
+
+<p>
+Sen benim en güzel tesadüfümsün.<br>
+İyi ki varsın Hanife. 💖<br><br>
+Seni çok seviyorum. ❤️
+</p>
+
+<button onclick="alert('Hanife ❤️ Seni Sonsuza Kadar Seveceğim!')">
+💖 Bana Tıkla 💖
+</button>
+</div>
+
+<div class="kalp" style="left:15%;">❤️</div>
+<div class="kalp" style="left:35%;animation-delay:1s;">❤️</div>
+<div class="kalp" style="left:55%;animation-delay:2s;">❤️</div>
+<div class="kalp" style="left:75%;animation-delay:3s;">❤️</div>
+<div class="kalp" style="left:90%;animation-delay:4s;">❤️</div>
+
+</body>
+</html>
